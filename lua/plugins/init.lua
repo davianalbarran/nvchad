@@ -13,6 +13,12 @@ return {
     end,
   },
 
+  {
+    "sotte/presenting.nvim",
+    opts = {},
+    cmd = { "Presenting" }
+  },
+
   -- test new blink
   -- { import = "nvchad.blink.lazyspec" },
 
